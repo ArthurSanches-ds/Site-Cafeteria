@@ -10,24 +10,25 @@
 
     <header>
         <div class="logo">Café Noir.</div>
+        <button class="menu-toggle" id="menuToggle">☰</button>
         <nav>
             <ul>
-                <li><a href="#">Início</a></li>
-                <li><a href="#">Cardápio</a></li>
-                <li><a href="#">Sobre Nós</a></li>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
             </ul>
         </nav>
         <a href="#" class="btn-reserva">Fazer Pedido</a>
     </header>
 
-    <section class="hero">
+    <section id="inicio" class="hero">
         <div class="hero-content">
             <h1>O verdadeiro sabor do café moído na hora.</h1>
             <p>Desperte seus sentidos com grãos selecionados e uma experiência minimalista e inesquecível.</p>
             <a href="#" class="btn-principal">Conhecer o Cardápio</a>
         </div>
     </section>
-    <section class="menu-section">
+    <section id="cardapio" class="menu-section">
         <h2>Nossos Cafés Especiais</h2>
         <div class="menu-grid">
             <div class="card">
@@ -50,10 +51,30 @@
             </div>
         </div>
     </section>
+<section id="sobre" class="sobre-section">
+    <div class="sobre-content">
+        <div class="sobre-texto">
+            <h2>Nossa História</h2>
+            <p>O Café Noir nasceu da paixão por transformar o café em uma experiência. Desde 2018, selecionamos grãos especiais de origem única, preparados por baristas apaixonados pelo que fazem.</p>
+            <p>Aqui, cada xícara conta uma história. Venha fazer parte da nossa.</p>
+        </div>
+        <div class="sobre-imagem">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600" alt="Nossa cafeteria"/>
+        </div>
+    </div>
+</section>
     
     <footer>
         <p>&copy; 2026 Café Noir | Desenvolvido por <strong>GS Sistema</strong></p>
     </footer>
+    <script>
+    const toggle = document.getElementById('menuToggle');
+    const nav = document.querySelector('nav');
+
+    toggle.addEventListener('click', function() {
+        nav.classList.toggle('aberto');
+    });
+</script>
 
 </body>
 </html>
